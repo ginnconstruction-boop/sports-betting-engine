@@ -1,0 +1,27 @@
+{
+  "runId": "43fcca460b77e2d069994f2893dc1f76c33c69e73f072037fa72f9d0c63c440c",
+  "schemaVersion": "college-forward-operations-v1",
+  "captureEventId": "2026-12-08-0700-ct",
+  "trigger": "SCHEDULED_0700_CT",
+  "scheduledFor": "2026-12-08T13:00:00.000Z",
+  "startedAt": "2026-12-08T23:56:03.094Z",
+  "completedAt": "2026-12-08T23:56:03.774Z",
+  "dryRun": false,
+  "status": "DEGRADED",
+  "observations": [],
+  "requestPlan": [],
+  "metrics": {
+    "apiRequests": 1,
+    "cacheHits": 0,
+    "cfbdRequests": 0,
+    "marketRequests": 0
+  },
+  "deferred": [],
+  "providerFailures": [],
+  "discoveryFailures": [
+    "Odds-provider free event discovery failed: [getUpcomingEvents(americanfootball_ncaaf)] Invalid or unauthorized API key. Check ODDS_API_KEY.",
+    "ESPN group 80 discovery failed: NFL data source returned HTTP 400",
+    "ESPN group 81 discovery failed: NFL data source returned HTTP 400"
+  ],
+  "idempotentRetry": false
+}
