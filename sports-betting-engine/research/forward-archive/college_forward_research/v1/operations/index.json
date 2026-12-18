@@ -1207,6 +1207,12 @@
       "captureEventId": "2026-12-17-1400-ct",
       "completedAt": "2026-12-17T23:28:51.662Z",
       "trigger": "SCHEDULED_1400_CT"
+    },
+    {
+      "id": "3ef8b3ae9aaf826d2cbc387203a4e0dcabcfbfc6ef3613f374ff96f1941a8ab5",
+      "captureEventId": "2026-12-18-0700-ct",
+      "completedAt": "2026-12-18T17:59:24.327Z",
+      "trigger": "SCHEDULED_0700_CT"
     }
   ]
 }
