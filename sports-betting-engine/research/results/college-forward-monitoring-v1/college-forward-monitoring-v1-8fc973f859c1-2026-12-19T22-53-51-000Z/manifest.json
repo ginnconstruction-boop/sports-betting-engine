@@ -1,0 +1,11 @@
+{
+  "schemaVersion": "college-forward-monitoring-v1-manifest",
+  "generatedAt": "2026-12-19T22:53:51.000Z",
+  "artifactHash": "8fc973f859c10e1082df3929dc3b1375e31e85667690973ea1b7e37e8d873fd8",
+  "datasetHash": "63ad19d9281ef2c9efe4f2ef8025c46f1ee18e9cf79c24535e471422860d3f44",
+  "files": [
+    "artifact.json",
+    "manifest.json",
+    "report.md"
+  ]
+}
